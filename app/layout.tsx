@@ -5,9 +5,21 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 
 const inter = Inter({ subsets: ["latin"] });
 
+const title = "Could you accept my PR?";
+const description =
+  "Explore pull request merge times, active maintainers, and review patterns for a GitHub repository.";
+
 export const metadata: Metadata = {
-  title: "Could you accept my pr?",
-  description: "Please accept my PR!",
+  metadataBase: new URL("https://could-you-accept-my-pr.com"),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    siteName: title,
+    title,
+    description,
+    url: "./",
+  },
 };
 
 export default function RootLayout({
